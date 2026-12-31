@@ -31,6 +31,8 @@ module from this repository and installed from Settings, Plugins. There is no Ja
 - `src/lib.rs`: the plugin: the line on the map, what a change does to it,
   what is saved.
 - `src/view.rs`: the card and the 3D comparison, drawn by the plugin itself.
+- `scenes/`: what the pictures of the plugin on the Corvus GCS website show, for
+  `corvus-scene` (`src/scene` there). It is not part of the module.
 - `lang/`: German, French and the dialect file.
 
 The web plugin this replaces (`trajectory-viewer.js`, its stylesheet, its
